@@ -1,3 +1,15 @@
 ## Requirements
 
-User creation should begin with the submission of an email address. This results in a email being set to the address given. Following a link in the email allows the user to enter their name and a password. This creates the user along with a database to store their data.
+### User Story
+A visitor to the site submits their email address to sign up. They recieve an email at the address given. Clicking a link in the email opens a form where they can enter their name and a password to create an account. They are then registered and logged into the site.
+
+### Technical Requirements (Front End)
+* Form to submit email address
+* Email with link to sign up
+* Form to enter name and password
+
+### Technical Requirements (Back End)
+* Model to store email of interested visitors
+* Email generation and delivery
+* Saving user and generating personal db
+
