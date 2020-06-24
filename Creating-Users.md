@@ -13,3 +13,12 @@ A visitor to the site submits their email address to sign up. They recieve an em
 * Email generation and delivery
 * Saving user and generating personal db
 
+    restoreUserFromSession () {
+        getUser()
+        getCouchUserDBAccessFromUserModel()
+    }
+    createUser () {
+        createCouchUser()
+        createCouchUserDB()
+        saveCouchUserUBAccessToUserModel()
+    }
