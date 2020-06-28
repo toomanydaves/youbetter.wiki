@@ -1,0 +1,2 @@
+## Current Status
+In production, nginx is running as reverse proxy and access to couchdb is in a subdirectory. Although this setup seems to work for Couch itself, Fauxton is not functioning beyond initial user sign in.
