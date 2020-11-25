@@ -1,11 +1,11 @@
 ## Prerequisites
 
 * Git
-* Docker Engine + Compose.
+* Docker Engine + Compose
 
 ## Set Up
 
-1. Clone the repository.
+1. Clone the repository
 2. Add the following environment files and settings (those in quotation marks should be changed and "s removed) in the top-level directory:
 
 _.env.prod_
