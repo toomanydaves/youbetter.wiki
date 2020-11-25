@@ -6,7 +6,7 @@
 ## Set Up
 
 1. Clone the repository
-2. Add the following environment files and settings (values in quotation marks should be changed and "s removed) in the top-level directory:
+2. In the top-level directory, add the following environment files and settings (values in quotation marks should be changed and "s removed):
 
 _.env.prod_
 
