@@ -1,38 +1,45 @@
+## Prerequisites
+
+* Git
+* Docker Engine + Compose.
+
 ## Set Up
 
-In order to run the production code, the following environment files and settings must first be created in the top-level directory:
+1. Clone the repository.
+2. Add the following environment files and settings (those in quotation marks should be changed and "s removed) in the top-level directory:
 
 _.env.prod_
 
     DEBUG=0
-    SECRET_KEY=your-secret-key
-    FERNET_KEY=url-safe-base64-encoded-32-byte-key
-    DJANGO_ALLOWED_HOSTS=your.domain localhost 127.0.0.1 [::1]
+    SECRET_KEY="your-secret-key"
+    FERNET_KEY="url-safe-base64-encoded-32-byte-key"
+    DJANGO_ALLOWED_HOSTS="your.domain localhost 127.0.0.1 [::1]"
     SQL_ENGINE=django.db.backends.postgresql
-    SQL_DATABASE=your-db
-    SQL_USER=your-user
-    SQL_PASSWORD=your-password
+    SQL_DATABASE="your-db"
+    SQL_USER="your-user"
+    SQL_PASSWORD="your-password"
     SQL_HOST=db
     SQL_PORT=5432
     DATABASE=postgres
-    NOSQL_USER=your-user
-    NOSQL_PASSWORD=your-password
+    NOSQL_USER="your-user"
+    NOSQL_PASSWORD="your-password"
     NOSQL_HOST=nosql:5984
 
 _.env.prod.db_
 
-    POSTGRES_USER=your-user
-    POSTGRES_PASSWORD=your-password
-    POSTGRES_DB=your-db
+    POSTGRES_USER="your-user"
+    POSTGRES_PASSWORD="your-password"
+    POSTGRES_DB="your-db"
 
 _.env.prod.nosql_
 
-    COUCHDB_USER=your-user
-    COUCHDB_PASSWORD=your-password
+    COUCHDB_USER="your-user"
+    COUCHDB_PASSWORD="your-password"
 
 ## Commands
 
-Build new images, spin up containers and run a daemon in the background:
+
+Build new images, spin up containers and run a daemon in the background\*:  
 
     $ docker-compose -f docker-compose.prod.yml up -d --build
 
@@ -49,6 +56,8 @@ Check and follow the log for errors:
 Bring down the containers:
 
     $ docker-compose -f docker-compose.prod.yml down
+
+<sup>\*In development, the file argument (-f) to docker-compose may be omitted, e.g. $ docker-compose ~~-f docker-compose.yml~~ up -d --build</sup>
 
 ## Background
 
